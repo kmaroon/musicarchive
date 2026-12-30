@@ -153,8 +153,15 @@ const PHOTOS = [
   { src: "images/restorations-9795-2.jpg" },
   { src: "images/som-3036.jpg" },
   { src: "images/theburningparis-2663.jpg" },
-  { src: "images/thewholefam-3018.jpg" }
-
+  { src: "images/thewholefam-3018.jpg" },
+  { src: "images/ThursdayCrowdHOB-KimberlyMaroon-1.jpg" },
+  { src: "images/Avail-KimberlyMaroon-2.jpg" },
+  { src: "images/Avail-KimberlyMaroon-3.jpg" },
+  { src: "images/Avail-KimberlyMaroon-5.jpg" },
+  { src: "images/TheChariotSOR-KimberlyMaroon-1.jpg" },
+  { src: "images/TheChariotSOR-KimberlyMaroon-4.jpg" },
+  { src: "images/PolarBearClub-KimberlyMaroon-1.jpg" }
+  
 ];
 
 // ── INIT ──────────────────────────────────────────────────────
