@@ -159,6 +159,7 @@ const PHOTOS = [
   { src: "images/Avail-KimberlyMaroon-3.jpg" },
   { src: "images/Avail-KimberlyMaroon-5.jpg" },
   { src: "images/TheChariotSOR-KimberlyMaroon-1.jpg" },
+   { src: "images/TheChariotSOR-KimberlyMaroon-3.jpg" },
   { src: "images/TheChariotSOR-KimberlyMaroon-4.jpg" },
   { src: "images/PolarBearClub-KimberlyMaroon-1.jpg" }
   
